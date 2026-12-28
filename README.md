@@ -4,11 +4,14 @@ Public product and support website, hosted on [GitHub Pages](https://ciesls.gith
 The site is plain HTML and CSS; GitHub Pages serves the repository root from `main`.
 
 - `index.html`: product description, feature tour, Free and Pro, and frequently asked questions.
+- `pl/index.html`: Polish homepage, a translation of `index.html` with Polish captures (`screenshots/framed/pl-*.webp`). Change both together, and keep app terms as in the app (Limity, Analizy, Cykliczne).
+- `404.html`: not-found page in English and Polish. It uses `/tallio/` absolute URLs, so update them for a custom domain.
 - `support.html`: contact and troubleshooting.
 - `styles.css`: shared responsive design.
 - `screenshots/`: displayed images use the approved ASC design and current app captures, with silver iPhone 17 Pro frames applied using frames-cli and transparent WebP exports without marketing headlines. Dated image URLs keep cached older assets from appearing on the page.
 - Shortcuts, Siri, and Apple Intelligence copy reflects the current native actions and their language, Pro, and device requirements.
-- `sitemap.xml`: public page URLs.
+- `sitemap.xml`: public page URLs. Update `lastmod` when a page changes.
+- `app-icon-108.png`: small header and footer icon; `app-icon.png` is the 1024 px original.
 
 The privacy policy lives at [`legal/privacy.html`](legal/privacy.html) so the product, support, and legal pages deploy together.
 
